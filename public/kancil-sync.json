@@ -1,0 +1,49 @@
+{
+  "version": "2.1.0",
+  "releasedAt": "2026-11-28T08:00:00.000Z",
+  "releaseNotes": {
+    "title": "Sinkronisasi Pusat KANCIL Modern & Data Santri Semester Ganjil",
+    "added": [
+      "Tambahan data master santri kelas IX-B Trubus Iman",
+      "Template e-Rapor Kemendikdasmen revisi kolom deskripsi capaian kompetensi"
+    ],
+    "changed": [
+      "Pembaruan KKM default rumpun eksakta menjadi 75",
+      "Optimalisasi kurva katrol bertingkat agar nilai tetap proporsional"
+    ],
+    "updated": [
+      "Pengumuman resmi jadwal pengisian e-Rapor Semester Ganjil",
+      "Metadata thumbnail dan deskripsi resmi Sekolah Trubus Iman"
+    ]
+  },
+  "appConfig": {
+    "appDescription": "KANCIL Modern (Katrol Nilai Cepat dan Adil) — Sistem pengolahan, kalibrasi kurva nilai, dan ekspor e-Rapor Kemendikdasmen resmi Sekolah Trubus Iman. Mendukung penyimpanan lokal perangkat (Offline) dan sinkronisasi pusat via GitHub (Online).",
+    "schoolName": "Sekolah Trubus Iman",
+    "foundationName": "Yayasan Pondok Pesantren Modern Trubus Iman",
+    "academicYear": "2026/2027",
+    "semester": "Ganjil"
+  },
+  "announcements": [
+    {
+      "id": "ann-pusat-01",
+      "title": "Batas Akhir Unggah Leger & e-Rapor Semester Ganjil 2026/2027",
+      "body": "Seluruh wali kelas dan guru mata pelajaran dimohon menyelesaikan proses katrol nilai dan ekspor format e-Rapor sebelum tanggal 18 Desember 2026.",
+      "date": "2026-11-28",
+      "priority": "penting",
+      "author": "Kurikulum Sekolah Trubus Iman"
+    },
+    {
+      "id": "ann-pusat-02",
+      "title": "Pembaruan Template Impor e-Rapor Kemendikdasmen",
+      "body": "Gunakan opsi pembulatan standar bilangan bulat pada menu Lembar Nilai agar berkas Excel dapat langsung diimpor ke aplikasi e-Rapor tanpa error format.",
+      "date": "2026-11-25",
+      "priority": "info",
+      "author": "Tim IT Trubus Iman"
+    }
+  ],
+  "coreStudents": [
+    { "id": "st-013", "nis": "260113", "nisn": "0114829101", "nama": "Muhammad Zaidan Al-Farisi", "kelas": "IX-B", "jenisKelamin": "L", "angkatan": "2024", "status": "Aktif" },
+    { "id": "st-014", "nis": "260114", "nisn": "0114829102", "nama": "Aisyah Humaira Azzahra", "kelas": "IX-B", "jenisKelamin": "P", "angkatan": "2024", "status": "Aktif" },
+    { "id": "st-015", "nis": "260115", "nisn": "0114829103", "nama": "Rayyan Pratama Wijaya", "kelas": "IX-B", "jenisKelamin": "L", "angkatan": "2024", "status": "Aktif" }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "KANCIL Modern — Katrol Nilai Cepat dan Adil",
+  "description": "Aplikasi pengolahan nilai, kalibrasi kurva katrol adil, ekspor format e-Rapor Kemendikdasmen & leger resmi Sekolah Trubus Iman dengan penyimpanan perangkat offline dan sinkronisasi GitHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
